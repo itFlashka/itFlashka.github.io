@@ -1,5 +1,8 @@
 // script.js
 
+// Переключатель падающего снега
+window.SNOW_ENABLED = true;
+
 // Конфигурация проектов для парсинга версий
 const PROJECTS_CONFIG = {
     'bwt': {
